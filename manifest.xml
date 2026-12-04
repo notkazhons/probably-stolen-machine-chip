@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Manifest>
+  <ID>MachineChip</ID>
+  <Name>Machine Chip</Name>
+  <Author>kazhons</Author>
+  <ModVersion>1.0.0</ModVersion>
+  <Description>Machine chips: a HUD screen per machine showing output and status lights. Farm and general chip types, settings per chip, and a visit from Dr. Jackson.</Description>
+  <Assemblies>
+    <Assembly>MachineChip.dll</Assembly>
+  </Assemblies>
+  <Capabilities/>
+</Manifest>
